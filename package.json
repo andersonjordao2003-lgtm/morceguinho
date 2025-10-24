@@ -1,0 +1,17 @@
+{
+  "name": "csi-bot",
+  "version": "1.0.0",
+  "description": "Bot CSI com sistema de quiz, loja, ranking e tickets.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@discordjs/rest": "^2.6.0",
+    "discord-api-types": "^0.38.31",
+    "discord.js": "^14.24.0",
+    "dotenv": "^17.2.3",
+    "fs": "^0.0.1-security"
+  }
+}

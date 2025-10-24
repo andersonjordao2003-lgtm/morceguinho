@@ -1,0 +1,41 @@
+{
+  "users": {
+    "1251623385776259082": {
+      "coins": 9500,
+      "purchases": [
+        {
+          "id": "1",
+          "name": "🦇 Nitro",
+          "when": 1761337996538
+        }
+      ]
+    }
+  },
+  "shop": {
+    "1": {
+      "name": "🦇 Nitro",
+      "price": 500,
+      "stock": 4
+    },
+    "2": {
+      "name": "🦇 Pix de 50",
+      "price": 700,
+      "stock": 3
+    },
+    "3": {
+      "name": "🦇 Decoração de avatar",
+      "price": 300,
+      "stock": 10
+    },
+    "4": {
+      "name": "🦇 Decoração de perfil",
+      "price": 250,
+      "stock": 10
+    }
+  },
+  "settings": {
+    "rankingMessageId": "1431379318667219097",
+    "shopMessageId": "1431379313881518111",
+    "ticketsMessageId": "1431379317346271302"
+  }
+}
